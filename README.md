@@ -1,9 +1,9 @@
 # Muhammad Hassan
-### Senior Full Stack Engineer | Agentic AI Engineer | Cloud-Native Application Architect
+### Senior Software Engineer | Full Stack & Agentic AI Engineer
 
-I design and build **scalable enterprise applications and production-oriented AI systems**—from modern web platforms and distributed backends to RAG pipelines, tool-using agents, and cloud-native deployments.
+I build **scalable software products and intelligent AI-powered applications**—combining modern frontend engineering, robust backend architecture, distributed systems, and practical Generative AI.
 
-With **10+ years of software engineering experience**, I work across frontend, backend, architecture, and AI engineering. I focus on turning complex business requirements into secure, maintainable, observable systems.
+With **10+ years of software engineering experience**, I deliver end-to-end solutions across web platforms, APIs, SaaS products, and AI-enabled workflows. I care about clean architecture, maintainable code, security, performance, and turning real business requirements into dependable software.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mahassanjalal-181717?style=flat&logo=github)](https://github.com/Mahassanjalal)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/muhammadhassandev/)
@@ -11,51 +11,53 @@ With **10+ years of software engineering experience**, I work across frontend, b
 
 ---
 
-## What I Build
+## Areas of Focus
 
-- **Enterprise full-stack platforms** — responsive applications, APIs, authentication, multi-tenancy, and role-based access control.
-- **Agentic AI applications** — agents that reason over tasks, use tools, maintain context, request approvals, and coordinate workflows.
-- **RAG and knowledge systems** — document ingestion, chunking, embeddings, vector retrieval, grounded responses, and source attribution.
-- **Distributed backend systems** — microservices, event-driven workflows, queues, caching, and resilient integrations.
-- **Cloud-native delivery** — containerization, CI/CD, Kubernetes deployment, monitoring, and operational automation.
+- **Full-stack product engineering:** modern web applications, responsive interfaces, API design, authentication, and authorization.
+- **Agentic AI systems:** tool-using agents, agent orchestration, memory, streaming, human approvals, and guardrails.
+- **Retrieval-Augmented Generation:** document ingestion, embeddings, vector search, grounded answers, and source attribution.
+- **Backend and distributed systems:** microservices, event-driven architecture, queues, caching, and multi-tenant systems.
+- **Cloud and delivery engineering:** Docker, CI/CD, Kubernetes fundamentals, deployment automation, and observability.
 
-## Featured Engineering Projects
+## Selected Projects
 
-A curated selection of public repositories demonstrating applied AI, full-stack architecture, and backend engineering.
+These are selected projects from my repositories that demonstrate hands-on product and engineering work.
 
-| Project | What it demonstrates | Technology |
+| Project | Overview | Stack |
 | --- | --- | --- |
-| [CodeSentinel — Multi-Agent Code Review](https://github.com/Mahassanjalal/multi-agent-code-review) | Multi-agent code analysis for security, performance, logic, and maintainability; LangGraph orchestration and GitHub PR automation. | Python, FastAPI, LangGraph, React, Gemini |
-| [AgentDesk — Full-Stack Agentic App](https://github.com/Mahassanjalal/agentdesk) | Agent loop, tool execution, memory, streaming, AG-UI events, client-side tools, human approvals, and guardrails. | Angular, NestJS, PostgreSQL, TypeScript |
-| [RAG Chatbot](https://github.com/Mahassanjalal/rag-chatbot) | Authenticated document Q&A with PDF ingestion, semantic retrieval, user-isolated knowledge, background jobs, and local inference. | Django REST, PostgreSQL, ChromaDB, Ollama, Celery |
-| [LeadFinder AI SaaS](https://github.com/Mahassanjalal/LeadFinder-AI-SaaS) | Multi-tenant SaaS foundations for lead management, AI scoring, subscription plans, usage credits, and server-side authorization. | Next.js, TypeScript, Prisma, SQLite |
-| [Job Search Agent Bot](https://github.com/Mahassanjalal/job-search-agent-telegram-bot) | Multi-agent job discovery and ranking, saved searches, conversational sessions, and scheduled alerts for GCC markets. | TypeScript, OpenAI Agents SDK, Gemini, Telegram |
-| [AI Agents with MCP Integration](https://github.com/Mahassanjalal/AI-Agents-with-MCP-Integration) | Tool-enabled AI assistant using MCP, Gemini, server-sent events, and browser automation. | Node.js, TypeScript, Express, MCP, Gemini |
+| [AgentDesk — Full-Stack Agentic Application](https://github.com/Mahassanjalal/agentdesk) | An end-to-end agentic application demonstrating agent loops, tool execution, conversation memory, streaming, AG-UI events, client-side tools, approval workflows, and guardrails. | Angular, NestJS, PostgreSQL, TypeScript |
+| [RAG Chatbot](https://github.com/Mahassanjalal/rag-chatbot) | Document intelligence application with authenticated PDF ingestion, chunking, embeddings, semantic retrieval, user-isolated knowledge, background processing, and source-aware answers. | Django REST, PostgreSQL, ChromaDB, Ollama, Celery, Redis |
+| [LeadFinder AI SaaS](https://github.com/Mahassanjalal/LeadFinder-AI-SaaS) | SaaS CRM concept with lead management, AI-assisted scoring and outreach, organization-level tenancy, role-based access, subscriptions, and usage credits. | Next.js, TypeScript, Prisma |
+| [Job Search Agent Bot](https://github.com/Mahassanjalal/job-search-agent-telegram-bot) | Conversational multi-agent job discovery for GCC markets, with profile-based ranking, saved searches, subscriptions, and scheduled alerts. | TypeScript, Agents SDK, Gemini, Telegram |
+| [Chatterly — Real-Time Video Chat](https://github.com/Mahassanjalal/chatterly) | Real-time video chat platform concept featuring WebRTC matching, messaging, privacy controls, moderation, and Redis-backed scalability. | Next.js, TypeScript, Node.js, Socket.IO, WebRTC, MongoDB, Redis |
 
-## Technical Stack
+## Technical Skills
 
-### Application Engineering
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+### Frontend
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat&logo=reactivex&logoColor=white)
+![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=flat)
+
+### Backend & APIs
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
 
-### AI Engineering
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+### AI & Agentic Systems
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat)
+![RAG](https://img.shields.io/badge/RAG-2563EB?style=flat)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-5B5BD6?style=flat)
-![RAG](https://img.shields.io/badge/RAG-2563EB?style=flat)
-![Vector Search](https://img.shields.io/badge/Vector_Search-7C3AED?style=flat)
+![MCP](https://img.shields.io/badge/MCP-5B5BD6?style=flat)
 ![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat&logo=ollama&logoColor=white)
 
-### Data, Infrastructure & Delivery
+### Data, Messaging & Infrastructure
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
@@ -64,19 +66,19 @@ A curated selection of public repositories demonstrating applied AI, full-stack 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![GitHub_Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-## Engineering Principles
+## Engineering Approach
 
-- Design for security, reliability, maintainability, and measurable performance.
-- Prefer clear boundaries, typed contracts, and explicit ownership of business logic.
-- Use asynchronous processing and event-driven patterns where they improve resilience and scale.
-- Treat AI output as untrusted: validate inputs and outputs, apply guardrails, evaluate quality, and keep humans in control of consequential actions.
-- Document architectural trade-offs and make systems observable from development through production.
+- Build modular systems with clear boundaries and well-defined API contracts.
+- Apply secure authentication, authorization, validation, and tenant-aware data access.
+- Use asynchronous processing and event-driven patterns where they improve reliability and scale.
+- Design AI workflows with validation, guardrails, evaluation, observability, and human oversight.
+- Prioritize maintainability, automated testing, operational visibility, and clear technical documentation.
 
-## Currently Exploring
+## Current Interests
 
-Advanced agent orchestration, MCP-based integrations, reliable long-running agent workflows, RAG evaluation, LLM observability, and cloud-native architectures for AI workloads.
+Production-grade agentic workflows, MCP integrations, RAG evaluation, LLM observability, AI application architecture, and scalable cloud-native systems.
 
 ## Connect
 
@@ -86,4 +88,4 @@ Advanced agent orchestration, MCP-based integrations, reliable long-running agen
 
 ---
 
-*I enjoy engineering systems that move beyond demos—software that is useful, testable, secure, and ready to evolve.*
+*Building reliable software products and practical AI systems that solve real-world problems.*
